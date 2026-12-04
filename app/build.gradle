@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ivankruchkov.flipclock'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.ivankruchkov.flipclock'
+        // ASUS Fonepad K004 (ME371MG): Android 4.1 = API 16
+        minSdk 16
+        targetSdk 19
+        versionCode 6
+        versionName '2.4'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Никаких зависимостей (AndroidX и т.п.) — только системный Android API
